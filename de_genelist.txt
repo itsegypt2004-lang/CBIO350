@@ -1,0 +1,4 @@
+gene	log2FoldChange
+IGLC2	12.1
+SEPTIN3	-4.6
+SYNGR1	-4.7
